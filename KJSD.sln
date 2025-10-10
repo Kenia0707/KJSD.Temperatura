@@ -1,9 +1,13 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
-VisualStudioVersion = 17.13.35913.81 d17.13
+VisualStudioVersion = 17.13.35913.81
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "KJSD.Temperatura", "KJSD.Temperatura\KJSD.Temperatura.csproj", "{EA8F849D-E51E-4232-9880-EE835D12F487}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "KJSD.Temperatura.UnitTestMSTest", "KJSD.Temperatura.UnitTestMSTest\KJSD.Temperatura.UnitTestMSTest.csproj", "{D3AEEE49-96C6-4F3D-AAEC-AD16F16142EF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "KJSD.Temperatura.UnitTest.AppxUnit", "KJSD.Temperatura.UnitTest.AppxUnit\KJSD.Temperatura.UnitTest.AppxUnit.csproj", "{D0117CF8-2C05-4B67-8E3A-AB292E37E21B}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -15,6 +19,14 @@ Global
 		{EA8F849D-E51E-4232-9880-EE835D12F487}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{EA8F849D-E51E-4232-9880-EE835D12F487}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{EA8F849D-E51E-4232-9880-EE835D12F487}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D3AEEE49-96C6-4F3D-AAEC-AD16F16142EF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D3AEEE49-96C6-4F3D-AAEC-AD16F16142EF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D3AEEE49-96C6-4F3D-AAEC-AD16F16142EF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D3AEEE49-96C6-4F3D-AAEC-AD16F16142EF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D0117CF8-2C05-4B67-8E3A-AB292E37E21B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D0117CF8-2C05-4B67-8E3A-AB292E37E21B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D0117CF8-2C05-4B67-8E3A-AB292E37E21B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D0117CF8-2C05-4B67-8E3A-AB292E37E21B}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
